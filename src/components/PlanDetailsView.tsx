@@ -14,6 +14,7 @@ import StayTravelSmart from "./StayTravelSmart";
 import TravelLikeALocal from "./TravelLikeALocal";
 import AISurpriseCard from "./AISurpriseCard";
 import AITripSummaryView from "./AITripSummaryView";
+import AIExtraInsights from "./AIExtraInsights";
 
 const PREFERRED_CURRENCY_DATA: Record<string, { symbol: string; flag: string; rate: number }> = {
   INR: { symbol: "₹", flag: "🇮🇳", rate: 83.50 },
@@ -645,6 +646,9 @@ export default function PlanDetailsView({
                   {plan.summary}
                 </p>
               </motion.div>
+
+              {/* ✨ AI Traveler Insights, Personalized Recommendations, and AI Verdict Card */}
+              <AIExtraInsights plan={plan} currentTheme={currentTheme} />
             </div>
           )}
 
