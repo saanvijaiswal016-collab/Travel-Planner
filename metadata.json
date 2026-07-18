@@ -1,0 +1,6 @@
+{
+  "name": "TravelMate AI",
+  "description": "A premium Material Design 3 AI-powered travel assistant that creates custom day-wise itineraries, budget breakdowns, and dynamic packing lists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
