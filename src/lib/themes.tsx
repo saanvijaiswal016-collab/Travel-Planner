@@ -65,7 +65,7 @@ const japanTheme: DestinationTheme = {
       </svg>
       
       {/* Minimalist Torii Gate in foreground */}
-      <svg className="absolute bottom-0 left-[10%] w-[35%] h-[50%] text-red-600" viewBox="0 0 100 100" preserveAspectRatio="contain">
+      <svg className="absolute bottom-0 left-[10%] w-[35%] h-[50%] text-red-600" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet">
         {/* Top pillars */}
         <rect x="10" y="20" width="80" height="6" rx="2" fill="currentColor" />
         <rect x="15" y="29" width="70" height="5" fill="currentColor" />
@@ -149,7 +149,7 @@ const thailandTheme: DestinationTheme = {
       </div>
 
       {/* Longtail Boat silhouette floating */}
-      <svg className="absolute bottom-[20%] left-[35%] w-[35%] h-[20%] text-[#4a3118]" viewBox="0 0 120 40" preserveAspectRatio="contain">
+      <svg className="absolute bottom-[20%] left-[35%] w-[35%] h-[20%] text-[#4a3118]" viewBox="0 0 120 40" preserveAspectRatio="xMidYMid meet">
         {/* Curved hull */}
         <path d="M 10 20 Q 50 40, 110 20 L 105 10 L 15 10 Z" fill="currentColor" stroke="#331e0b" strokeWidth="1" />
         {/* Longtail propeller stick */}
@@ -244,7 +244,7 @@ const parisTheme: DestinationTheme = {
       <div className="absolute right-[30%] top-[35%] w-1.5 h-1.5 bg-white rounded-full animate-ping" style={{ animationDelay: "1s" }} />
 
       {/* Eiffel Tower Silhouette */}
-      <svg className="absolute bottom-0 left-[32%] w-[36%] h-[85%] text-[#311c5e] opacity-95" viewBox="0 0 100 120" preserveAspectRatio="contain">
+      <svg className="absolute bottom-0 left-[32%] w-[36%] h-[85%] text-[#311c5e] opacity-95" viewBox="0 0 100 120" preserveAspectRatio="xMidYMid meet">
         {/* Base pillars arched */}
         <path d="M 20 120 L 25 110 Q 50 110, 75 110 L 80 120 Z" fill="currentColor" />
         <path d="M 28 110 Q 50 110, 72 110 L 68 85 L 32 85 Z" fill="currentColor" />
@@ -388,7 +388,7 @@ const dubaiTheme: DestinationTheme = {
       </svg>
       
       {/* Main sleek skyscrapers silhouette (Burj Khalifa in middle) */}
-      <svg className="absolute bottom-0 left-[25%] w-[50%] h-[80%] text-slate-900 opacity-95" viewBox="0 0 100 120" preserveAspectRatio="contain">
+      <svg className="absolute bottom-0 left-[25%] w-[50%] h-[80%] text-slate-900 opacity-95" viewBox="0 0 100 120" preserveAspectRatio="xMidYMid meet">
         {/* Burj spire */}
         <rect x="47" y="10" width="6" height="110" fill="currentColor" />
         {/* Tapered levels */}
