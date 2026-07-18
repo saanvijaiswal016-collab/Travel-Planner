@@ -29,7 +29,7 @@ export default function PhoneContainer({ children }: PhoneContainerProps) {
       <div className="w-full max-w-md mb-4 flex items-center justify-between bg-white border border-slate-200 rounded-2xl px-4 py-2 text-xs text-slate-600 font-sans shadow-sm">
         <div className="flex items-center gap-2">
           <span className="w-2.5 h-2.5 rounded-full bg-blue-600 animate-pulse" />
-          <span className="font-bold text-slate-800">TravelMate AI Emulator</span>
+          <span className="font-bold text-slate-800">Atlas Travel Companion Emulator</span>
         </div>
         <div className="flex bg-slate-100 p-1 rounded-xl border border-slate-200">
           <button
@@ -99,7 +99,7 @@ export default function PhoneContainer({ children }: PhoneContainerProps) {
               <div className="w-3 h-3 rounded-full bg-green-400" />
             </div>
             <div className="bg-slate-50 px-8 py-1 rounded-md border border-slate-250 w-96 text-center truncate font-medium text-slate-600">
-              https://travelmate.ai/dashboard
+              https://atlas.ai/dashboard
             </div>
             <div className="flex items-center gap-1 font-medium">
               <Wifi size={12} className="text-blue-600" />

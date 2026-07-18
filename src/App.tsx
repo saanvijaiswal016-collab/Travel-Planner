@@ -108,7 +108,7 @@ export default function App() {
       setScreen("details");
     } catch (err: any) {
       console.error("Generation error:", err);
-      setErrorMsg(err.message || "Failed to establish connect with TravelMate AI backend.");
+      setErrorMsg(err.message || "Failed to establish connect with Atlas AI backend.");
       setScreen("preferences");
     }
   };

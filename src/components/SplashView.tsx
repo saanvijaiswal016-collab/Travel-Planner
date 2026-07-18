@@ -216,7 +216,7 @@ export default function SplashView({ onComplete }: SplashViewProps) {
           </div>
 
           {/* LOWER LOGO BRANDING */}
-          <div className="h-28 flex flex-col justify-center items-center z-10 text-center pb-4">
+          <div className="h-32 flex flex-col justify-center items-center z-10 text-center pb-4">
             <AnimatePresence>
               {showLogo && (
                 <motion.div
@@ -224,13 +224,27 @@ export default function SplashView({ onComplete }: SplashViewProps) {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.6, ease: "easeOut" }}
-                  className="space-y-2"
+                  className="space-y-3 flex flex-col items-center"
                 >
-                  <h1 className="text-3xl font-extrabold tracking-widest font-display text-white">
-                    TravelMate <span className="text-indigo-400">AI</span>
-                  </h1>
-                  <p className="text-[11px] text-slate-400 font-medium tracking-wide">
-                    "Travel like a local, not like a tourist."
+                  {/* Minimalist Premium Atlas Logo */}
+                  <div className="flex items-center gap-3">
+                    <svg className="w-10 h-10 text-indigo-400" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      {/* Outer dotted orbit representing globe */}
+                      <circle cx="50" cy="50" r="44" stroke="currentColor" strokeWidth="2" strokeDasharray="4 4" className="opacity-40" />
+                      {/* Main compass/globe outline */}
+                      <circle cx="50" cy="50" r="36" stroke="currentColor" strokeWidth="3" />
+                      {/* Mountain Peak silhouette in background */}
+                      <path d="M28 62 L43 40 L53 52 L68 32 L78 62 Z" fill="currentColor" fillOpacity="0.1" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" />
+                      {/* Subtle location pin nested at the center */}
+                      <path d="M50 22 C43 22 38 27 38 34 C38 43 50 56 50 56 C50 56 62 43 62 34 C62 27 57 22 50 22 Z" stroke="currentColor" strokeWidth="3" fill="#030307" strokeLinejoin="round" />
+                      <circle cx="50" cy="32" r="3" fill="currentColor" />
+                    </svg>
+                    <h1 className="text-4xl font-black tracking-widest font-display text-white">
+                      ATLAS
+                    </h1>
+                  </div>
+                  <p className="text-[11px] text-slate-300 font-bold tracking-wide max-w-[280px]">
+                    Travel like a local, not like a tourist.
                   </p>
                 </motion.div>
               )}

@@ -109,7 +109,7 @@ export default function PreferencesForm({
       {/* App Header Bar */}
       <div className="flex items-center justify-between mb-4 mt-2 z-20">
         <div>
-          <span className="text-slate-400 text-[10px] font-bold tracking-widest uppercase">TravelMate AI Portal</span>
+          <span className="text-slate-400 text-[10px] font-bold tracking-widest uppercase">Atlas Concierge Portal</span>
           <h2 className="text-xl font-black text-slate-800 flex items-center gap-1.5 font-display">
             Hey, {username}! <span className="animate-bounce">👋</span>
           </h2>

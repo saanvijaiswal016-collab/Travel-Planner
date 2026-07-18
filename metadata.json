@@ -1,6 +1,6 @@
 {
-  "name": "TravelMate AI",
-  "description": "A premium Material Design 3 AI-powered travel assistant that creates custom day-wise itineraries, budget breakdowns, and dynamic packing lists.",
+  "name": "Atlas",
+  "description": "Atlas: Travel like a local, not like a tourist. A premium AI-powered travel companion offering day-wise itineraries, local favorites, budget planners, and dynamic checklists.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

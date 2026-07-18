@@ -358,11 +358,16 @@ export default function AuthView({ onAuthSuccess }: AuthViewProps) {
       {/* TOP HEADER BRAND BAR */}
       <div className="z-20 w-full flex justify-between items-center pt-2">
         <div className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center shadow-md">
-            <Compass className="text-white w-4.5 h-4.5 animate-pulse" />
+          {/* Atlas Mini Logo */}
+          <div className="w-8 h-8 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center shadow-md text-indigo-400">
+            <svg className="w-5 h-5 text-indigo-400" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="44" stroke="currentColor" strokeWidth="3" strokeDasharray="4 4" className="opacity-40" />
+              <circle cx="50" cy="50" r="34" stroke="currentColor" strokeWidth="4" />
+              <path d="M30 60 L44 40 L53 52 L68 32 L78 60 Z" fill="currentColor" fillOpacity="0.1" stroke="currentColor" strokeWidth="3" strokeLinejoin="round" />
+            </svg>
           </div>
-          <span className="font-display font-black text-xs tracking-widest uppercase">
-            TravelMate <span className="text-indigo-400">AI</span>
+          <span className="font-display font-black text-xs tracking-widest uppercase text-white">
+            Atlas
           </span>
         </div>
         
